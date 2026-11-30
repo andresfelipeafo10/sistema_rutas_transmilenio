@@ -1,0 +1,9 @@
+EVIDENCIAS DEL PROYECTO
+
+1. pruebas_automatizadas_8_aprobadas.png
+Captura tomada en el computador del estudiante. Muestra ocho pruebas automatizadas finalizadas con el resultado OK.
+
+2. ejemplo_ruta_Portal_Norte_a_Calle_26.png
+Captura tomada en el computador del estudiante. Muestra la búsqueda de Portal Norte a Calle 26: seis estaciones, 21 minutos estimados, cero transbordos y cinco estados explorados.
+
+Nota: la red y los tiempos de demostración son ilustrativos, no oficiales. La prueba GTFS utiliza un ZIP pequeño sintético y no acredita una validación con el feed oficial completo.

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Red demostrativa para el prototipo de rutas",
+    "source": "Datos ilustrativos creados para probar el algoritmo; no representan una matriz oficial de servicios vigente.",
+    "transfer_penalty_seconds": 300
+  },
+  "closed_stations": [],
+  "stations": [
+    {"id": "PORTAL_NORTE", "name": "Portal Norte", "lat": 4.7542, "lon": -74.0451, "transfer": false},
+    {"id": "TOBERIN", "name": "Toberín", "lat": 4.7462, "lon": -74.0438, "transfer": false},
+    {"id": "CALLE_100", "name": "Calle 100", "lat": 4.6853, "lon": -74.0560, "transfer": false},
+    {"id": "HEROES", "name": "Héroes", "lat": 4.6684, "lon": -74.0585, "transfer": false},
+    {"id": "CALLE_72", "name": "Calle 72", "lat": 4.6598, "lon": -74.0593, "transfer": false},
+    {"id": "CALLE_26", "name": "Calle 26", "lat": 4.6104, "lon": -74.0700, "transfer": true},
+    {"id": "MUSEO_NACIONAL", "name": "Museo Nacional", "lat": 4.6150, "lon": -74.0672, "transfer": false},
+    {"id": "RICAURTE", "name": "Ricaurte", "lat": 4.6090, "lon": -74.0922, "transfer": false},
+    {"id": "PALOQUEMAO", "name": "Paloquemao", "lat": 4.6175, "lon": -74.0923, "transfer": false},
+    {"id": "CAD", "name": "CAD", "lat": 4.6250, "lon": -74.0870, "transfer": false}
+  ],
+  "connections": [
+    {"from": "PORTAL_NORTE", "to": "TOBERIN", "route_id": "DEMO_A", "route_name": "Línea demostrativa A", "seconds": 240},
+    {"from": "TOBERIN", "to": "CALLE_100", "route_id": "DEMO_A", "route_name": "Línea demostrativa A", "seconds": 240},
+    {"from": "CALLE_100", "to": "HEROES", "route_id": "DEMO_A", "route_name": "Línea demostrativa A", "seconds": 300},
+    {"from": "HEROES", "to": "CALLE_72", "route_id": "DEMO_A", "route_name": "Línea demostrativa A", "seconds": 180},
+    {"from": "CALLE_72", "to": "CALLE_26", "route_id": "DEMO_A", "route_name": "Línea demostrativa A", "seconds": 300},
+    {"from": "CALLE_26", "to": "MUSEO_NACIONAL", "route_id": "DEMO_B", "route_name": "Línea demostrativa B", "seconds": 180},
+    {"from": "CALLE_26", "to": "RICAURTE", "route_id": "DEMO_C", "route_name": "Línea demostrativa C", "seconds": 240},
+    {"from": "RICAURTE", "to": "PALOQUEMAO", "route_id": "DEMO_C", "route_name": "Línea demostrativa C", "seconds": 180},
+    {"from": "PALOQUEMAO", "to": "CAD", "route_id": "DEMO_C", "route_name": "Línea demostrativa C", "seconds": 180}
+  ]
+}
