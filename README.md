@@ -114,13 +114,4 @@ Como referencia para una futura mejora, TransMilenio publica conjuntos de datos 
 - Datos Abiertos Bogotá. (s. f.). *Especificación GTFS (General Transport Feed Specification) - SITP*. https://datosabiertos.bogota.gov.co/dataset/especificacion-gtfs-general-transport-feed-specification-sitp
 - TransMilenio S. A. (2026, 3 de noviembre). *Datos abiertos en tiempo real: TransMilenio conecta la operación del sistema con la tecnología de la ciudad*. https://www.transmilenio.gov.co/comunicaciones/noticias-de-transmilenio/especiales-transmilenio/datos-abiertos-tiempo-real-transmilenio-conecta-operacion-sistema-tecnologia-ciudad
 
-## 10. Antes de entregar
 
-- Ejecuta el programa en tu computador y conserva una captura.
-- Ejecuta las pruebas y conserva la salida real de la terminal.
-- Publica el proyecto en GitHub o GitLab.
-- Si el repositorio es privado, agrega al tutor como colaborador.
-- Graba el video individual de máximo cinco minutos.
-- Completa en el PDF los enlaces reales del repositorio y del video.
-
-**Importante:** no inventes resultados ni registros de Git. Los commits deben corresponder a cambios que realmente hayas realizado.
