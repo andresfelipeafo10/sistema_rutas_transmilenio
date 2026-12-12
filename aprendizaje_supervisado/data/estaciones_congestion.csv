@@ -1,0 +1,1001 @@
+﻿estacion,troncal,pasajeros_diarios,rutas_disponibles,tiempo_espera_min,conexiones,hora_pico,nivel_congestion
+Estacion_06,Americas,26466,19,17.17,7,1,Alta
+Estacion_47,Americas,2799,17,10.04,9,0,Baja
+Estacion_40,Norte,12528,23,19.15,7,1,Alta
+Estacion_27,NQS,14290,24,13.71,6,1,Alta
+Estacion_26,Suba,24139,18,4.09,5,0,Baja
+Estacion_52,NQS,4742,10,17.93,3,0,Baja
+Estacion_06,NQS,13588,15,10.81,3,1,Media
+Estacion_42,Norte,5417,11,4.55,8,1,Media
+Estacion_13,Americas,23842,16,4.75,1,1,Media
+Estacion_06,Norte,19336,20,14.38,1,1,Media
+Estacion_32,Calle 80,15405,10,2.85,4,0,Baja
+Estacion_59,Americas,12395,13,7.16,8,1,Media
+Estacion_45,Calle 80,5442,3,4.52,7,1,Media
+Estacion_46,Calle 80,27734,18,9.94,6,0,Media
+Estacion_44,Norte,19782,13,9.46,6,0,Media
+Estacion_48,NQS,10255,12,11.39,2,1,Media
+Estacion_31,Caracas,13004,14,7.03,4,1,Media
+Estacion_08,Caracas,22059,6,2.58,1,1,Media
+Estacion_51,Suba,21868,15,13.06,8,0,Media
+Estacion_28,Suba,14372,19,8.73,8,0,Baja
+Estacion_31,Suba,9784,10,13.72,3,1,Media
+Estacion_23,Suba,20139,5,3.96,3,1,Media
+Estacion_11,NQS,20089,10,2.25,4,1,Media
+Estacion_56,NQS,18391,6,6.47,9,1,Alta
+Estacion_47,Americas,3112,10,10.22,5,0,Baja
+Estacion_39,Suba,14711,16,9.09,8,1,Alta
+Estacion_25,Suba,18804,4,16.59,5,0,Media
+Estacion_50,Calle 80,28552,19,8.8,7,1,Alta
+Estacion_33,Norte,16241,7,11.55,6,0,Media
+Estacion_27,Caracas,10939,22,12.68,3,1,Media
+Estacion_28,Caracas,17118,18,2.39,9,1,Media
+Estacion_14,Calle 80,6140,8,11.27,8,1,Alta
+Estacion_06,Americas,3630,14,8.21,8,1,Media
+Estacion_34,Calle 80,20665,4,9.58,10,1,Alta
+Estacion_54,Suba,29600,4,3.81,3,1,Alta
+Estacion_04,Americas,25535,23,16.09,1,0,Media
+Estacion_52,NQS,17926,20,18.96,6,0,Media
+Estacion_50,Suba,2167,5,2.4,4,1,Baja
+Estacion_17,Caracas,29652,8,12.82,5,1,Alta
+Estacion_38,Americas,14039,6,15.75,3,1,Media
+Estacion_10,Americas,9400,11,7.13,4,1,Media
+Estacion_46,NQS,26883,8,16.18,4,1,Alta
+Estacion_43,Caracas,22646,9,13.38,4,1,Alta
+Estacion_22,Caracas,22739,14,18.72,8,1,Alta
+Estacion_05,Americas,9055,6,19.66,6,1,Alta
+Estacion_59,Suba,29763,22,2.76,5,0,Media
+Estacion_27,Calle 80,14133,18,10.01,2,1,Media
+Estacion_54,Norte,16411,19,11.85,6,0,Baja
+Estacion_41,Americas,22778,5,4.64,2,1,Media
+Estacion_47,Suba,20140,18,8.05,4,1,Alta
+Estacion_46,Norte,5996,21,19.78,5,1,Media
+Estacion_12,Caracas,9772,6,2.29,2,0,Baja
+Estacion_22,Norte,11474,19,10.15,4,1,Media
+Estacion_29,NQS,28479,10,17.17,3,0,Alta
+Estacion_30,Suba,21721,20,7.83,9,1,Alta
+Estacion_03,NQS,11624,13,10.64,9,0,Media
+Estacion_33,Caracas,22307,20,19.6,1,0,Media
+Estacion_10,Americas,22417,5,10.55,7,1,Alta
+Estacion_45,Caracas,12432,10,4.36,7,1,Media
+Estacion_41,Calle 80,12691,8,2.93,4,0,Baja
+Estacion_56,Americas,26935,7,19.02,5,0,Alta
+Estacion_45,Americas,17293,9,6.78,8,0,Media
+Estacion_22,Suba,5336,10,11.07,4,1,Media
+Estacion_59,Americas,21874,4,3.63,1,0,Media
+Estacion_25,Americas,18098,18,9.63,4,0,Media
+Estacion_20,Caracas,15759,14,18.74,3,0,Media
+Estacion_55,NQS,22028,21,11.04,4,0,Media
+Estacion_23,Norte,27306,18,19.48,3,0,Alta
+Estacion_05,Caracas,10582,5,6.66,2,1,Media
+Estacion_29,Suba,13160,3,11.08,10,1,Alta
+Estacion_48,Americas,6495,11,17.47,2,0,Media
+Estacion_12,Calle 80,19765,13,10.07,8,1,Alta
+Estacion_28,Americas,12679,7,7.03,8,1,Media
+Estacion_08,Norte,10928,19,17.4,7,0,Media
+Estacion_42,Caracas,21199,15,9.02,10,1,Alta
+Estacion_29,Suba,12836,19,11.55,1,1,Media
+Estacion_20,Americas,14467,4,19.58,4,1,Alta
+Estacion_14,Suba,13761,20,5.36,2,0,Baja
+Estacion_34,Caracas,8497,6,7.43,6,0,Baja
+Estacion_41,NQS,4648,12,2.56,7,0,Baja
+Estacion_57,NQS,24990,12,9.05,9,0,Media
+Estacion_27,NQS,3660,20,5.6,4,1,Baja
+Estacion_10,NQS,10421,8,14.24,3,1,Media
+Estacion_50,Norte,20357,7,5.26,10,1,Alta
+Estacion_38,Calle 80,4807,9,14.15,7,1,Media
+Estacion_43,NQS,20010,10,6.74,8,1,Alta
+Estacion_06,Americas,22259,6,8.39,5,0,Media
+Estacion_19,NQS,20225,6,8.28,5,0,Media
+Estacion_47,Norte,9846,7,14.9,4,0,Media
+Estacion_50,Suba,1573,12,10.4,8,0,Baja
+Estacion_27,Norte,26734,9,8.5,3,1,Alta
+Estacion_49,Caracas,10470,11,17.35,10,0,Media
+Estacion_51,NQS,24345,18,12.3,2,0,Media
+Estacion_24,Caracas,6736,7,5.85,5,0,Baja
+Estacion_54,Calle 80,5710,22,18.2,4,1,Media
+Estacion_18,Suba,23567,19,8.17,7,1,Alta
+Estacion_15,NQS,28253,6,2.7,7,0,Media
+Estacion_41,Americas,25959,9,10.9,10,0,Media
+Estacion_39,Suba,22786,6,4.23,8,0,Media
+Estacion_09,Caracas,8153,8,6.29,3,1,Media
+Estacion_50,Caracas,27484,10,15.45,3,0,Media
+Estacion_12,Caracas,20368,5,4.35,9,1,Alta
+Estacion_49,NQS,5992,2,16.52,5,1,Alta
+Estacion_01,Suba,4751,12,18.86,1,1,Media
+Estacion_48,Calle 80,26264,18,12.92,9,0,Alta
+Estacion_48,Calle 80,8979,8,14.79,7,0,Media
+Estacion_47,Calle 80,23211,21,14.84,1,0,Media
+Estacion_40,NQS,5021,10,19.87,8,1,Alta
+Estacion_29,NQS,9135,22,8.15,7,0,Baja
+Estacion_43,Suba,9222,7,4.93,7,0,Baja
+Estacion_17,Norte,9152,14,11.35,9,0,Baja
+Estacion_47,Calle 80,20568,19,11.6,5,1,Alta
+Estacion_34,Calle 80,27518,3,5.2,5,1,Alta
+Estacion_28,Calle 80,27400,23,13.04,7,0,Media
+Estacion_31,Calle 80,22505,10,2.25,2,1,Media
+Estacion_35,Caracas,6873,13,18.7,2,1,Media
+Estacion_03,NQS,28857,16,6.76,9,1,Alta
+Estacion_09,Norte,16720,16,2.71,3,1,Media
+Estacion_15,Americas,16833,2,3.95,6,0,Baja
+Estacion_07,Caracas,21341,21,6.32,3,1,Media
+Estacion_27,Suba,23304,16,6.93,3,1,Media
+Estacion_41,Suba,28635,24,2.59,6,1,Media
+Estacion_40,Calle 80,17889,12,7.03,9,1,Media
+Estacion_29,Calle 80,18692,16,5.47,5,1,Media
+Estacion_52,NQS,22621,12,8.82,2,0,Media
+Estacion_34,NQS,8398,22,8.93,3,1,Media
+Estacion_05,NQS,9923,21,8.1,2,1,Media
+Estacion_46,Norte,19139,22,7.9,9,0,Media
+Estacion_35,Norte,2859,13,3.62,4,0,Baja
+Estacion_39,Norte,10294,20,2.45,4,1,Baja
+Estacion_34,Caracas,21822,10,5.64,1,0,Baja
+Estacion_34,Americas,29308,12,15.62,5,1,Alta
+Estacion_06,Americas,16065,19,19.83,10,1,Alta
+Estacion_34,Americas,12591,3,18.71,5,1,Alta
+Estacion_48,Norte,13771,18,11.08,7,0,Media
+Estacion_19,Suba,20878,2,11.57,2,0,Media
+Estacion_37,Americas,16790,15,7.66,2,1,Media
+Estacion_02,Caracas,1673,12,15.93,8,1,Media
+Estacion_21,Americas,16638,12,15.77,1,0,Media
+Estacion_27,Norte,12602,13,17.2,5,0,Media
+Estacion_59,NQS,21323,13,18.12,4,0,Media
+Estacion_13,Caracas,26378,11,9.82,1,1,Alta
+Estacion_17,NQS,28911,12,15.8,6,1,Alta
+Estacion_25,NQS,18697,15,16.52,10,0,Media
+Estacion_60,Calle 80,11514,19,7.55,1,0,Baja
+Estacion_52,Caracas,13874,14,18.73,9,0,Media
+Estacion_03,Norte,6117,16,3.7,6,1,Media
+Estacion_15,Americas,28143,21,19.9,8,0,Alta
+Estacion_50,Americas,25572,24,15.86,1,0,Media
+Estacion_04,NQS,25766,4,3.68,9,0,Media
+Estacion_52,Caracas,10515,18,13.81,1,1,Media
+Estacion_17,Norte,10344,7,2.62,10,0,Baja
+Estacion_56,Caracas,25842,6,15.86,7,0,Alta
+Estacion_18,NQS,16792,20,16.39,4,1,Alta
+Estacion_27,Calle 80,21435,3,12.84,1,0,Media
+Estacion_40,Norte,15205,21,17.42,7,0,Media
+Estacion_08,Suba,13840,19,3.76,1,1,Media
+Estacion_34,NQS,19334,24,6.97,7,1,Media
+Estacion_31,Caracas,24577,17,9.46,8,0,Media
+Estacion_48,Caracas,10689,22,2.76,3,0,Baja
+Estacion_60,Norte,24466,4,10.07,3,0,Media
+Estacion_40,Caracas,8082,22,6.77,3,1,Baja
+Estacion_25,NQS,12682,5,9.07,3,1,Media
+Estacion_25,Norte,27468,9,9.65,2,1,Alta
+Estacion_26,Norte,28680,4,17.83,3,1,Alta
+Estacion_49,Suba,27793,11,6.87,7,0,Media
+Estacion_20,Suba,10165,19,18.09,4,1,Media
+Estacion_11,Caracas,25457,8,9.67,8,1,Alta
+Estacion_21,NQS,28147,20,7.9,9,0,Media
+Estacion_02,NQS,29368,15,11.05,8,1,Alta
+Estacion_07,Norte,1606,16,9.52,6,1,Media
+Estacion_06,Norte,22605,23,6.63,4,1,Media
+Estacion_47,Caracas,29906,11,11.05,10,1,Alta
+Estacion_44,Calle 80,23176,9,4.73,3,0,Media
+Estacion_42,Suba,7762,24,8.33,5,0,Baja
+Estacion_28,Caracas,23115,14,12.18,5,0,Media
+Estacion_44,Calle 80,4052,16,9.44,8,1,Media
+Estacion_10,Calle 80,14938,8,16.83,6,1,Alta
+Estacion_55,Calle 80,19161,6,6.62,8,0,Media
+Estacion_31,Suba,14237,5,19.46,10,0,Media
+Estacion_57,Norte,21295,7,16.12,4,0,Media
+Estacion_10,NQS,7966,6,19.42,9,1,Alta
+Estacion_30,Americas,18581,19,17.09,2,0,Media
+Estacion_42,Caracas,19700,3,4.56,10,0,Media
+Estacion_30,Caracas,19380,16,11.48,2,0,Media
+Estacion_27,Calle 80,9390,23,5.06,9,1,Baja
+Estacion_10,Suba,9856,19,16.73,4,0,Media
+Estacion_23,Norte,8476,11,12.51,10,0,Baja
+Estacion_15,Norte,14391,3,6.74,2,0,Media
+Estacion_19,Suba,17993,21,18.73,5,0,Media
+Estacion_42,Caracas,11513,2,4.07,10,0,Media
+Estacion_38,Calle 80,12889,17,12.15,1,1,Media
+Estacion_37,Calle 80,9306,17,14.98,3,1,Media
+Estacion_22,Americas,7347,6,3.06,1,1,Media
+Estacion_58,Norte,20066,19,12.76,4,1,Media
+Estacion_06,Norte,24666,6,16.69,4,1,Alta
+Estacion_21,Americas,9430,7,3.22,7,0,Baja
+Estacion_08,NQS,25957,20,11.22,3,1,Alta
+Estacion_21,Americas,17558,24,6.65,2,0,Baja
+Estacion_58,Norte,5863,8,13.93,2,0,Media
+Estacion_22,NQS,11614,23,4.14,10,1,Media
+Estacion_55,Caracas,1217,23,18.87,10,0,Baja
+Estacion_30,NQS,2135,19,18.11,3,0,Baja
+Estacion_42,Americas,10748,5,5.35,2,0,Baja
+Estacion_28,Norte,14179,8,7.82,1,0,Baja
+Estacion_16,NQS,24128,17,12.58,10,1,Alta
+Estacion_46,Norte,4894,24,14.93,8,1,Media
+Estacion_59,Americas,25336,20,9.97,8,0,Media
+Estacion_16,Calle 80,7801,11,4.81,3,0,Baja
+Estacion_47,NQS,5011,7,3.87,7,1,Media
+Estacion_16,Norte,21297,24,20.0,1,1,Alta
+Estacion_44,Americas,23456,8,10.2,7,0,Media
+Estacion_48,Caracas,18543,9,17.71,6,1,Alta
+Estacion_27,NQS,4355,24,10.68,4,0,Baja
+Estacion_45,Suba,4345,14,18.6,8,0,Baja
+Estacion_17,Suba,12312,8,3.58,7,0,Baja
+Estacion_05,Norte,14067,2,4.05,5,1,Media
+Estacion_06,Americas,29960,11,18.73,2,0,Alta
+Estacion_27,Americas,9308,24,19.05,1,0,Media
+Estacion_55,Caracas,6585,11,7.66,10,0,Baja
+Estacion_08,Norte,28432,18,8.39,3,0,Media
+Estacion_28,Norte,5465,7,10.14,4,1,Media
+Estacion_43,NQS,1765,19,9.49,7,0,Baja
+Estacion_13,Norte,13261,19,5.42,3,0,Baja
+Estacion_44,Caracas,12631,15,18.17,4,1,Alta
+Estacion_19,NQS,18971,19,6.56,8,1,Media
+Estacion_49,Suba,26455,15,14.69,6,0,Media
+Estacion_35,NQS,28055,10,3.21,7,1,Alta
+Estacion_33,Suba,9399,18,2.7,1,1,Media
+Estacion_11,Calle 80,29444,21,13.77,5,1,Alta
+Estacion_28,Americas,19347,21,8.1,5,1,Media
+Estacion_52,Americas,3019,6,13.8,7,1,Media
+Estacion_02,NQS,28215,17,3.69,2,0,Media
+Estacion_46,Americas,5002,2,19.1,2,0,Media
+Estacion_30,Norte,18069,15,15.47,8,0,Media
+Estacion_44,Caracas,23932,15,17.77,7,0,Media
+Estacion_40,Suba,8233,10,4.46,9,1,Media
+Estacion_26,Suba,8848,24,7.76,3,0,Baja
+Estacion_19,Calle 80,14809,22,8.63,10,0,Baja
+Estacion_38,Suba,26661,2,11.67,3,1,Alta
+Estacion_09,Norte,7484,6,7.34,7,1,Media
+Estacion_36,Americas,20240,6,3.09,2,1,Media
+Estacion_06,NQS,14125,22,8.64,10,0,Baja
+Estacion_39,Caracas,4243,13,6.58,4,0,Baja
+Estacion_38,NQS,21616,18,8.95,9,1,Alta
+Estacion_06,NQS,25144,20,5.55,4,0,Baja
+Estacion_46,NQS,17693,19,6.71,8,0,Baja
+Estacion_25,Caracas,6114,4,13.29,5,1,Media
+Estacion_48,Calle 80,5516,5,8.99,1,0,Baja
+Estacion_03,NQS,13281,11,8.22,2,1,Media
+Estacion_11,Calle 80,15686,9,11.61,7,0,Media
+Estacion_30,Caracas,17013,19,15.89,2,1,Alta
+Estacion_12,Suba,8066,5,8.82,3,1,Media
+Estacion_20,Americas,15522,10,12.58,6,1,Media
+Estacion_40,Norte,9557,7,19.39,3,0,Media
+Estacion_09,Suba,20899,6,11.4,2,1,Alta
+Estacion_41,Calle 80,24098,5,18.38,7,1,Alta
+Estacion_07,Norte,19928,6,16.29,7,1,Alta
+Estacion_11,Norte,1036,14,3.06,8,0,Baja
+Estacion_36,Americas,29770,11,9.72,10,0,Media
+Estacion_48,Calle 80,1689,12,14.57,2,0,Baja
+Estacion_11,NQS,29984,13,19.76,5,0,Alta
+Estacion_18,Caracas,1921,19,10.25,3,1,Media
+Estacion_56,Americas,15977,21,3.67,10,1,Media
+Estacion_60,Calle 80,4073,14,12.12,6,1,Media
+Estacion_35,Suba,3760,16,4.28,1,1,Baja
+Estacion_27,Suba,20819,18,15.53,7,1,Alta
+Estacion_21,Caracas,22108,17,11.14,1,0,Media
+Estacion_37,NQS,4428,5,15.02,3,0,Media
+Estacion_36,Suba,29324,24,17.65,8,1,Alta
+Estacion_18,Caracas,10293,5,13.32,6,0,Baja
+Estacion_02,Suba,10231,11,13.02,8,0,Media
+Estacion_10,NQS,9612,17,15.58,6,1,Alta
+Estacion_58,Americas,14375,11,17.16,9,1,Alta
+Estacion_26,Americas,6157,7,17.64,6,0,Baja
+Estacion_29,Americas,13318,23,2.66,1,0,Baja
+Estacion_29,Norte,7089,3,12.01,1,0,Baja
+Estacion_47,Americas,2491,7,5.89,8,1,Media
+Estacion_04,Suba,11693,24,17.49,1,1,Media
+Estacion_05,NQS,20496,18,13.67,4,1,Alta
+Estacion_17,Americas,23130,4,9.56,1,1,Alta
+Estacion_30,Americas,11247,19,5.39,4,0,Baja
+Estacion_41,Caracas,10388,24,8.1,6,1,Media
+Estacion_30,Americas,23837,4,14.67,2,0,Alta
+Estacion_27,Caracas,20755,11,5.68,5,0,Media
+Estacion_57,Suba,25132,12,3.68,10,1,Alta
+Estacion_10,NQS,27277,5,17.98,1,1,Alta
+Estacion_35,Calle 80,24816,6,15.76,1,0,Media
+Estacion_33,Suba,28159,5,5.6,3,0,Media
+Estacion_29,Norte,13083,6,7.26,9,0,Baja
+Estacion_49,Calle 80,12445,11,19.5,5,1,Media
+Estacion_17,NQS,10325,12,14.75,7,1,Alta
+Estacion_58,Caracas,7821,7,12.99,1,0,Baja
+Estacion_20,Suba,22716,8,7.54,8,0,Media
+Estacion_33,NQS,21719,6,7.38,1,0,Media
+Estacion_32,Norte,24241,20,2.71,8,0,Media
+Estacion_51,Calle 80,5854,6,15.11,2,0,Media
+Estacion_27,Americas,15246,22,2.78,9,0,Baja
+Estacion_18,Norte,7437,14,2.09,3,0,Baja
+Estacion_02,Suba,26898,20,15.13,2,1,Alta
+Estacion_22,Americas,8755,16,19.08,4,1,Alta
+Estacion_50,Caracas,5173,8,15.62,1,0,Baja
+Estacion_01,Americas,17526,15,10.49,2,1,Media
+Estacion_54,NQS,26493,8,10.75,6,0,Media
+Estacion_33,Norte,27557,4,9.85,4,1,Alta
+Estacion_09,Americas,3786,7,7.84,4,0,Baja
+Estacion_19,Calle 80,10451,8,11.39,9,1,Media
+Estacion_34,Calle 80,5452,5,9.76,2,0,Baja
+Estacion_19,Caracas,9928,2,12.77,4,1,Alta
+Estacion_07,NQS,16481,23,18.17,2,0,Media
+Estacion_40,Norte,9136,13,19.91,5,1,Alta
+Estacion_41,Caracas,2958,11,3.42,4,0,Baja
+Estacion_08,Americas,15791,23,8.92,1,1,Media
+Estacion_17,NQS,2531,7,5.25,1,0,Baja
+Estacion_15,NQS,7574,11,8.34,9,1,Alta
+Estacion_40,Calle 80,1015,21,7.17,1,0,Baja
+Estacion_44,Americas,3517,16,5.14,8,1,Baja
+Estacion_44,Norte,13653,11,15.75,10,1,Alta
+Estacion_57,Caracas,25671,7,10.93,5,1,Alta
+Estacion_47,Caracas,23464,2,18.55,4,0,Alta
+Estacion_20,Suba,3866,3,2.59,8,0,Baja
+Estacion_07,Calle 80,2010,5,3.21,10,0,Baja
+Estacion_37,Norte,10804,20,9.26,2,1,Media
+Estacion_55,NQS,19916,16,3.44,10,1,Alta
+Estacion_59,NQS,22655,11,6.73,10,0,Media
+Estacion_14,Calle 80,24871,20,19.75,2,1,Alta
+Estacion_15,Americas,10924,5,5.76,1,0,Baja
+Estacion_03,Suba,5872,6,5.57,8,1,Media
+Estacion_09,Americas,1764,11,12.33,1,0,Baja
+Estacion_34,Caracas,5259,23,10.96,7,0,Baja
+Estacion_33,Caracas,2889,16,12.45,1,0,Baja
+Estacion_23,Americas,25964,21,8.78,7,0,Media
+Estacion_19,Caracas,8784,7,16.88,3,0,Media
+Estacion_50,Americas,24871,21,4.49,1,0,Baja
+Estacion_28,Norte,17042,3,9.71,1,0,Media
+Estacion_49,NQS,16629,7,14.42,2,0,Media
+Estacion_58,Norte,14189,14,17.63,6,1,Alta
+Estacion_20,Calle 80,24757,3,8.65,1,0,Media
+Estacion_13,Americas,2260,21,12.22,9,0,Baja
+Estacion_58,Caracas,3690,21,3.24,7,1,Baja
+Estacion_39,Norte,13278,14,5.07,3,1,Media
+Estacion_18,Suba,12440,9,3.24,10,0,Media
+Estacion_38,Suba,16822,4,15.1,7,1,Alta
+Estacion_31,Norte,22396,16,7.19,7,1,Alta
+Estacion_55,Calle 80,18039,14,15.03,2,1,Alta
+Estacion_16,NQS,8466,19,3.2,8,0,Baja
+Estacion_60,NQS,10491,15,17.53,6,0,Media
+Estacion_57,Americas,22818,4,17.04,10,0,Alta
+Estacion_11,Americas,6842,4,3.6,5,1,Baja
+Estacion_10,Norte,15621,19,2.43,7,1,Media
+Estacion_32,Suba,16625,5,3.01,4,1,Alta
+Estacion_03,Caracas,22758,23,17.37,1,1,Alta
+Estacion_18,Caracas,21716,4,6.22,2,0,Media
+Estacion_27,NQS,14476,18,11.87,9,0,Media
+Estacion_59,Calle 80,9966,24,9.67,8,1,Media
+Estacion_60,Caracas,11669,12,16.32,4,1,Alta
+Estacion_10,Caracas,12936,3,10.8,7,0,Media
+Estacion_54,Suba,7356,22,11.01,1,0,Baja
+Estacion_06,Suba,19137,6,19.8,1,1,Alta
+Estacion_45,Caracas,7043,14,4.7,6,0,Baja
+Estacion_51,Suba,19812,24,16.95,7,0,Media
+Estacion_54,Suba,22793,19,2.93,10,1,Media
+Estacion_14,Caracas,28894,3,10.6,8,0,Media
+Estacion_54,Calle 80,4448,20,17.95,3,0,Baja
+Estacion_07,Norte,23032,5,13.97,9,1,Alta
+Estacion_32,Suba,3493,19,14.33,5,0,Baja
+Estacion_29,Calle 80,10780,16,6.74,9,1,Media
+Estacion_19,Caracas,6112,8,9.53,2,0,Baja
+Estacion_02,NQS,5706,11,8.6,1,0,Baja
+Estacion_47,Norte,6085,4,11.39,1,0,Baja
+Estacion_21,NQS,2274,24,10.32,10,1,Media
+Estacion_40,Caracas,24870,7,7.88,1,0,Media
+Estacion_25,Caracas,2772,9,7.5,10,1,Media
+Estacion_23,Caracas,12557,13,6.52,8,0,Baja
+Estacion_54,NQS,21276,17,8.57,2,0,Media
+Estacion_06,NQS,29722,13,4.7,9,1,Alta
+Estacion_45,NQS,25758,13,17.7,2,1,Alta
+Estacion_45,Americas,4979,15,12.84,2,1,Media
+Estacion_23,Norte,29645,21,4.41,6,0,Media
+Estacion_16,Norte,19953,11,14.49,3,0,Media
+Estacion_01,NQS,6207,21,17.26,3,1,Media
+Estacion_57,Calle 80,14013,20,6.28,2,0,Baja
+Estacion_57,Caracas,27619,24,4.71,7,0,Media
+Estacion_15,NQS,12395,23,2.16,1,1,Baja
+Estacion_02,Caracas,6325,20,2.85,3,1,Baja
+Estacion_08,Calle 80,26378,7,15.72,6,0,Alta
+Estacion_05,Norte,28637,19,19.77,5,1,Alta
+Estacion_50,Calle 80,29293,18,2.81,7,1,Alta
+Estacion_54,NQS,28716,8,15.47,3,0,Alta
+Estacion_10,NQS,26313,17,3.29,7,1,Media
+Estacion_45,Calle 80,14180,7,12.66,8,1,Alta
+Estacion_11,Norte,6576,14,15.61,4,0,Baja
+Estacion_23,NQS,18898,20,8.47,3,0,Baja
+Estacion_36,Americas,7403,6,2.2,6,0,Baja
+Estacion_44,Calle 80,14721,9,12.71,6,1,Alta
+Estacion_53,Norte,20026,20,19.84,1,0,Media
+Estacion_03,Norte,28451,12,6.64,6,0,Media
+Estacion_12,Norte,9383,24,5.41,2,0,Baja
+Estacion_17,Suba,8305,2,4.23,6,0,Baja
+Estacion_19,Calle 80,22307,18,11.99,10,0,Alta
+Estacion_60,NQS,1187,20,12.74,6,1,Media
+Estacion_47,Calle 80,17426,23,16.26,8,1,Media
+Estacion_20,Calle 80,22632,5,15.56,4,0,Alta
+Estacion_59,Calle 80,16976,24,18.07,10,0,Media
+Estacion_30,Calle 80,12135,11,16.5,9,0,Media
+Estacion_31,Suba,25028,10,6.45,10,1,Alta
+Estacion_27,Caracas,11760,10,12.01,8,1,Alta
+Estacion_09,NQS,21606,16,7.35,7,1,Alta
+Estacion_57,Suba,14460,17,7.94,6,1,Media
+Estacion_01,Calle 80,1770,12,18.77,10,0,Media
+Estacion_11,Suba,16385,3,14.27,9,0,Media
+Estacion_14,Norte,2434,24,19.54,5,0,Media
+Estacion_17,Calle 80,27998,7,9.5,1,1,Alta
+Estacion_08,Americas,18445,4,11.67,1,0,Media
+Estacion_02,Norte,11789,15,10.77,3,0,Baja
+Estacion_41,Americas,15100,11,3.93,1,1,Media
+Estacion_59,Norte,18956,16,6.26,3,1,Media
+Estacion_08,Caracas,8545,22,11.5,2,0,Baja
+Estacion_18,NQS,9363,4,3.21,10,1,Media
+Estacion_31,Caracas,13141,8,18.77,1,1,Alta
+Estacion_56,NQS,8498,13,4.23,7,1,Media
+Estacion_42,NQS,22980,20,5.56,4,1,Media
+Estacion_46,Norte,4010,15,15.78,2,0,Media
+Estacion_35,Americas,24972,10,3.74,8,1,Media
+Estacion_26,Calle 80,11107,16,18.21,10,1,Alta
+Estacion_12,Americas,17276,24,15.06,8,1,Alta
+Estacion_52,Americas,5575,13,3.24,10,1,Media
+Estacion_49,NQS,12176,22,14.45,6,1,Media
+Estacion_02,Calle 80,22884,19,13.37,7,1,Alta
+Estacion_43,Americas,8850,8,15.63,2,1,Media
+Estacion_06,Caracas,4836,7,16.91,9,1,Alta
+Estacion_45,Calle 80,16136,19,14.93,8,1,Alta
+Estacion_50,Calle 80,5712,6,12.55,3,0,Baja
+Estacion_08,Norte,10128,9,7.8,4,1,Media
+Estacion_27,Calle 80,14063,7,14.55,7,0,Media
+Estacion_08,Suba,17359,15,19.23,1,1,Alta
+Estacion_35,Caracas,19542,8,12.58,9,1,Alta
+Estacion_56,Norte,20623,17,13.96,3,1,Alta
+Estacion_05,Calle 80,25485,23,9.87,1,1,Media
+Estacion_24,NQS,2916,21,15.61,4,0,Baja
+Estacion_59,Americas,11507,23,19.96,9,0,Media
+Estacion_19,Norte,1030,2,4.89,3,1,Media
+Estacion_08,NQS,1273,12,5.64,6,1,Baja
+Estacion_30,Caracas,7156,7,11.71,9,1,Media
+Estacion_31,Suba,18346,23,10.66,1,1,Media
+Estacion_40,Suba,26941,18,12.29,8,1,Alta
+Estacion_19,NQS,23433,9,2.88,3,0,Baja
+Estacion_58,NQS,19743,14,9.28,7,0,Media
+Estacion_32,Americas,23567,15,12.49,2,1,Alta
+Estacion_18,Suba,5987,13,12.53,2,1,Media
+Estacion_58,Calle 80,25356,12,13.83,8,1,Alta
+Estacion_56,Suba,26818,3,14.96,9,1,Alta
+Estacion_30,Suba,3756,12,13.55,10,1,Media
+Estacion_02,Calle 80,14629,10,16.22,7,1,Alta
+Estacion_36,Norte,25071,20,13.25,5,1,Alta
+Estacion_34,Suba,14807,21,11.68,2,0,Baja
+Estacion_09,NQS,25374,19,12.91,3,1,Media
+Estacion_39,Caracas,28131,2,3.82,7,1,Alta
+Estacion_51,Calle 80,14765,21,6.92,4,0,Baja
+Estacion_07,Norte,2725,11,11.49,5,1,Media
+Estacion_44,Americas,10861,11,17.71,2,1,Alta
+Estacion_09,Calle 80,7240,23,14.22,5,1,Media
+Estacion_45,Suba,14749,21,3.63,3,0,Baja
+Estacion_26,Suba,17987,3,12.66,2,1,Alta
+Estacion_01,NQS,14453,10,5.99,2,0,Baja
+Estacion_58,Suba,6669,19,15.21,6,1,Media
+Estacion_10,Norte,9734,14,16.89,4,1,Alta
+Estacion_36,Caracas,20706,7,12.68,1,1,Media
+Estacion_11,Americas,1782,14,12.64,6,1,Media
+Estacion_56,Suba,7208,21,8.09,2,0,Baja
+Estacion_45,NQS,26878,7,10.03,1,1,Alta
+Estacion_49,Americas,3875,19,17.55,2,1,Media
+Estacion_26,Caracas,13028,18,15.02,5,0,Media
+Estacion_29,Calle 80,7002,22,11.36,10,0,Baja
+Estacion_39,NQS,4034,8,8.63,3,0,Baja
+Estacion_48,Calle 80,13259,6,2.91,3,1,Media
+Estacion_51,Caracas,16122,14,4.57,3,1,Media
+Estacion_02,Caracas,6108,14,5.47,4,1,Baja
+Estacion_40,Calle 80,3256,11,8.72,8,1,Media
+Estacion_07,Caracas,4906,19,18.99,4,0,Media
+Estacion_18,Suba,19895,20,11.09,7,1,Media
+Estacion_50,Suba,25949,7,6.23,9,0,Alta
+Estacion_16,Calle 80,6228,20,3.9,10,0,Baja
+Estacion_48,Suba,10291,7,8.09,6,0,Media
+Estacion_28,Caracas,10970,11,16.68,8,0,Media
+Estacion_14,NQS,11462,2,8.9,10,1,Media
+Estacion_21,Suba,8084,9,15.91,8,1,Media
+Estacion_32,Suba,2602,24,16.45,3,1,Media
+Estacion_46,Suba,16230,12,3.99,2,0,Baja
+Estacion_37,Norte,11364,18,12.96,2,0,Baja
+Estacion_56,Calle 80,10925,4,19.26,9,0,Media
+Estacion_53,Caracas,8679,16,9.24,6,1,Media
+Estacion_46,Suba,27951,10,2.92,3,0,Media
+Estacion_37,Calle 80,18704,19,18.62,4,0,Media
+Estacion_18,Caracas,13142,23,17.91,3,1,Media
+Estacion_25,Caracas,6956,14,11.4,9,1,Media
+Estacion_08,Norte,24233,4,11.94,7,1,Alta
+Estacion_23,Americas,26763,12,5.81,9,0,Media
+Estacion_56,Caracas,1937,4,16.75,4,1,Media
+Estacion_26,NQS,27961,12,10.97,5,0,Media
+Estacion_07,Norte,21283,3,2.61,2,1,Media
+Estacion_40,Calle 80,3895,16,14.29,10,0,Baja
+Estacion_58,Calle 80,22842,9,19.11,6,1,Alta
+Estacion_53,Calle 80,4114,6,16.92,6,1,Media
+Estacion_17,Norte,2475,2,6.99,5,1,Media
+Estacion_28,Calle 80,4344,22,2.96,3,0,Baja
+Estacion_32,NQS,14335,21,18.93,10,0,Media
+Estacion_15,Caracas,18968,20,18.87,5,1,Alta
+Estacion_17,NQS,12812,3,11.58,7,1,Alta
+Estacion_15,Americas,4537,10,13.56,1,0,Baja
+Estacion_60,Caracas,6776,24,10.33,3,0,Baja
+Estacion_45,Calle 80,25719,15,9.56,9,0,Alta
+Estacion_51,Americas,28917,4,4.15,1,0,Media
+Estacion_49,Calle 80,22874,5,3.74,2,0,Media
+Estacion_58,Calle 80,3999,8,6.19,9,0,Baja
+Estacion_07,NQS,24775,24,17.06,4,0,Media
+Estacion_53,Caracas,21068,5,4.62,3,0,Baja
+Estacion_04,Suba,16256,22,6.08,6,1,Media
+Estacion_29,Caracas,5154,17,11.88,2,0,Baja
+Estacion_36,Caracas,29904,23,5.87,1,0,Baja
+Estacion_22,NQS,13836,20,4.94,1,0,Baja
+Estacion_09,Americas,2281,9,12.14,1,1,Baja
+Estacion_12,Calle 80,7089,21,8.63,2,0,Baja
+Estacion_50,Suba,12637,5,13.27,7,0,Media
+Estacion_20,Norte,2807,8,18.42,3,0,Media
+Estacion_19,Suba,10394,6,4.72,1,0,Baja
+Estacion_56,Calle 80,14584,5,18.44,1,0,Media
+Estacion_09,Suba,28511,4,18.24,5,0,Alta
+Estacion_55,Suba,3504,6,16.92,9,1,Media
+Estacion_56,NQS,17729,4,13.36,4,0,Media
+Estacion_36,Suba,27557,10,13.16,1,0,Media
+Estacion_10,Suba,24380,3,13.51,3,1,Alta
+Estacion_10,NQS,27824,3,14.43,5,1,Alta
+Estacion_18,Calle 80,5940,24,2.3,2,1,Baja
+Estacion_35,Americas,24239,4,19.25,10,0,Alta
+Estacion_10,Suba,29381,3,12.54,8,0,Alta
+Estacion_28,Suba,10455,2,16.07,4,0,Media
+Estacion_07,Suba,15461,5,8.79,10,1,Alta
+Estacion_33,Americas,16394,14,2.22,4,0,Baja
+Estacion_02,Norte,15316,21,11.18,2,1,Media
+Estacion_43,Caracas,9403,18,11.13,10,1,Media
+Estacion_04,Calle 80,29156,15,9.87,10,1,Alta
+Estacion_12,Suba,28739,3,8.11,4,0,Media
+Estacion_11,Norte,12041,19,6.5,6,1,Media
+Estacion_50,Calle 80,24354,2,11.5,2,0,Media
+Estacion_04,Norte,12528,16,8.76,7,1,Media
+Estacion_26,Americas,24050,11,19.46,7,1,Alta
+Estacion_36,NQS,17958,22,5.11,8,1,Alta
+Estacion_31,Caracas,14635,9,7.75,6,0,Baja
+Estacion_41,Suba,4713,16,7.29,8,1,Media
+Estacion_49,Calle 80,19983,12,11.78,6,0,Media
+Estacion_24,NQS,10311,14,10.99,9,0,Media
+Estacion_50,Norte,7289,23,13.59,2,0,Baja
+Estacion_20,Norte,6603,18,19.1,5,1,Media
+Estacion_60,Caracas,29475,11,7.13,5,1,Alta
+Estacion_31,Suba,3995,12,14.47,6,0,Baja
+Estacion_45,NQS,24158,18,2.45,2,1,Media
+Estacion_53,Americas,26119,9,6.72,4,1,Alta
+Estacion_48,NQS,1900,5,10.35,10,0,Baja
+Estacion_52,NQS,18091,12,2.56,2,1,Media
+Estacion_33,Calle 80,17745,3,13.12,7,1,Alta
+Estacion_03,Calle 80,11401,5,14.21,7,0,Media
+Estacion_30,Calle 80,20335,11,15.44,5,0,Media
+Estacion_11,NQS,12851,20,11.3,1,1,Media
+Estacion_54,Norte,13751,19,12.87,1,0,Media
+Estacion_15,Caracas,13514,7,9.13,3,1,Media
+Estacion_14,NQS,24220,11,2.74,2,0,Baja
+Estacion_15,Norte,19361,5,3.8,1,0,Media
+Estacion_39,NQS,11992,19,13.79,2,0,Baja
+Estacion_35,NQS,27877,7,19.92,2,1,Alta
+Estacion_57,Suba,24260,20,2.28,9,1,Alta
+Estacion_25,Caracas,28051,21,12.04,7,1,Alta
+Estacion_17,Americas,22185,17,15.52,1,0,Media
+Estacion_03,Americas,12353,9,16.88,7,1,Alta
+Estacion_01,Suba,23416,23,11.81,2,1,Alta
+Estacion_23,Calle 80,10548,17,13.16,5,0,Baja
+Estacion_56,Norte,8857,16,14.54,1,1,Media
+Estacion_32,Americas,14080,21,17.46,1,0,Baja
+Estacion_54,Suba,29110,22,4.2,2,1,Alta
+Estacion_07,Norte,17470,3,18.67,5,1,Alta
+Estacion_06,Calle 80,12127,22,2.47,5,0,Baja
+Estacion_51,Calle 80,14393,19,17.05,4,0,Media
+Estacion_07,Norte,9445,6,3.38,7,1,Media
+Estacion_04,Caracas,20104,9,5.5,8,0,Media
+Estacion_25,Norte,11162,19,2.07,8,0,Baja
+Estacion_56,Calle 80,17078,6,10.01,6,0,Media
+Estacion_42,Americas,11725,12,8.02,6,1,Media
+Estacion_06,Suba,10301,17,4.99,5,0,Baja
+Estacion_51,NQS,29137,16,10.12,3,0,Media
+Estacion_51,Suba,11026,22,9.24,5,1,Baja
+Estacion_49,Americas,3045,4,15.82,1,0,Baja
+Estacion_55,Caracas,11979,8,18.08,10,1,Alta
+Estacion_15,Caracas,16432,24,13.75,4,1,Media
+Estacion_59,Suba,3744,15,4.24,8,1,Media
+Estacion_20,Americas,9865,7,7.32,10,0,Baja
+Estacion_49,Suba,5815,8,18.44,5,1,Alta
+Estacion_35,Norte,15519,9,3.6,9,1,Media
+Estacion_47,Americas,21971,14,9.32,5,0,Media
+Estacion_38,NQS,29086,8,18.97,2,0,Alta
+Estacion_39,Americas,12284,16,19.11,1,0,Media
+Estacion_37,Calle 80,26035,12,9.4,2,0,Media
+Estacion_47,Americas,7221,16,14.01,10,0,Media
+Estacion_45,Americas,23635,5,10.22,5,0,Media
+Estacion_09,Calle 80,17318,16,15.56,4,0,Media
+Estacion_50,Suba,22987,23,2.57,5,0,Media
+Estacion_33,NQS,22911,5,4.59,3,0,Media
+Estacion_20,Suba,16441,9,13.06,9,1,Alta
+Estacion_31,Norte,8465,17,6.19,10,0,Baja
+Estacion_59,Calle 80,16259,16,13.99,1,0,Media
+Estacion_52,Suba,24977,17,8.32,8,0,Media
+Estacion_51,Americas,29150,14,17.96,4,0,Alta
+Estacion_28,Suba,27898,17,16.75,1,0,Media
+Estacion_48,Americas,6262,16,10.87,10,0,Baja
+Estacion_24,Americas,18325,3,15.91,1,1,Alta
+Estacion_42,Suba,4033,19,6.88,3,1,Baja
+Estacion_39,Calle 80,20400,12,10.9,1,1,Alta
+Estacion_15,Americas,29778,3,5.55,5,1,Alta
+Estacion_16,Norte,2524,11,17.5,6,1,Media
+Estacion_04,Suba,20041,12,16.82,4,0,Media
+Estacion_09,NQS,28421,3,18.24,1,1,Alta
+Estacion_27,Calle 80,25569,24,17.79,2,1,Alta
+Estacion_29,Suba,12382,7,19.27,10,1,Alta
+Estacion_10,NQS,4013,9,6.11,9,1,Media
+Estacion_26,Suba,27794,12,18.77,10,0,Alta
+Estacion_37,Norte,27719,21,12.28,6,1,Alta
+Estacion_14,NQS,17790,19,9.6,6,1,Media
+Estacion_21,Norte,29388,19,12.09,8,0,Media
+Estacion_23,Norte,1133,7,8.17,7,0,Baja
+Estacion_31,Caracas,18882,21,7.19,5,1,Media
+Estacion_22,Suba,2117,21,6.34,3,0,Baja
+Estacion_45,Norte,28136,12,3.48,5,0,Media
+Estacion_20,NQS,20732,14,10.94,1,0,Media
+Estacion_27,Suba,27490,2,17.98,2,1,Alta
+Estacion_23,NQS,17317,19,13.34,8,0,Media
+Estacion_11,Caracas,3414,24,11.38,9,0,Baja
+Estacion_42,Norte,1769,12,9.71,2,0,Baja
+Estacion_15,Suba,10731,14,10.36,1,0,Baja
+Estacion_18,Norte,22561,13,5.77,1,1,Media
+Estacion_48,Calle 80,5380,3,16.81,8,1,Media
+Estacion_57,Calle 80,25713,16,5.57,4,1,Alta
+Estacion_41,Americas,7945,18,14.9,4,1,Media
+Estacion_55,Suba,15396,23,15.68,1,1,Media
+Estacion_52,Caracas,6889,23,12.35,10,0,Baja
+Estacion_29,Norte,14507,13,17.53,5,1,Alta
+Estacion_47,Suba,14113,24,7.24,8,0,Baja
+Estacion_20,Calle 80,1158,14,17.87,8,1,Media
+Estacion_28,Caracas,17467,16,15.13,2,1,Alta
+Estacion_33,Norte,23813,15,16.38,9,0,Alta
+Estacion_58,NQS,28152,24,13.96,6,1,Alta
+Estacion_51,NQS,10591,18,17.23,7,1,Alta
+Estacion_30,Calle 80,26537,4,19.88,3,0,Alta
+Estacion_40,Suba,26485,3,9.56,9,1,Alta
+Estacion_13,Suba,29664,11,16.65,10,0,Alta
+Estacion_49,Norte,11819,13,15.4,5,0,Media
+Estacion_34,Suba,25676,17,10.15,1,0,Media
+Estacion_32,Calle 80,17387,13,18.69,9,0,Media
+Estacion_46,NQS,2689,13,9.1,9,1,Media
+Estacion_38,NQS,8840,23,12.18,6,1,Media
+Estacion_05,NQS,20490,9,3.91,6,1,Media
+Estacion_18,Calle 80,5657,13,6.06,3,1,Media
+Estacion_11,Norte,13607,14,17.13,1,1,Alta
+Estacion_45,Norte,23473,12,9.14,10,0,Media
+Estacion_03,Calle 80,5343,24,9.09,5,0,Baja
+Estacion_13,Norte,15401,24,6.43,3,1,Media
+Estacion_36,Norte,7231,13,10.85,7,1,Media
+Estacion_42,Caracas,16558,12,16.5,1,0,Media
+Estacion_31,Americas,7980,15,18.11,1,1,Media
+Estacion_52,Americas,28998,6,3.26,3,0,Media
+Estacion_56,Norte,3224,11,12.35,5,0,Baja
+Estacion_08,Americas,28944,6,10.41,4,0,Media
+Estacion_58,Americas,23965,5,13.06,2,0,Media
+Estacion_37,Norte,25814,4,10.05,4,0,Media
+Estacion_39,Calle 80,25694,15,9.18,4,1,Alta
+Estacion_06,Americas,6440,2,10.49,6,1,Media
+Estacion_38,Americas,28002,16,12.48,6,1,Alta
+Estacion_44,NQS,18234,11,11.02,9,0,Media
+Estacion_35,Suba,28903,10,10.5,9,1,Alta
+Estacion_06,Caracas,26467,19,16.72,3,1,Alta
+Estacion_32,NQS,17809,14,15.42,10,0,Media
+Estacion_57,Norte,11859,18,8.14,6,0,Media
+Estacion_44,NQS,4401,18,16.41,2,0,Baja
+Estacion_09,Suba,3932,2,17.37,4,1,Media
+Estacion_58,Suba,12301,6,4.76,8,1,Media
+Estacion_58,Americas,24518,15,12.49,9,1,Alta
+Estacion_11,Caracas,15655,24,7.14,4,1,Media
+Estacion_49,Norte,14971,5,15.31,2,1,Alta
+Estacion_25,Caracas,8089,4,6.3,2,0,Baja
+Estacion_36,Caracas,17367,23,14.09,2,1,Alta
+Estacion_27,NQS,19504,24,6.59,7,0,Baja
+Estacion_47,Suba,29483,5,11.2,6,1,Alta
+Estacion_60,Americas,22153,11,19.08,5,1,Alta
+Estacion_48,NQS,18609,16,8.86,7,1,Alta
+Estacion_56,Norte,27393,6,17.76,9,0,Alta
+Estacion_57,Caracas,13324,9,19.77,8,1,Alta
+Estacion_06,Suba,28114,11,17.75,2,1,Alta
+Estacion_16,Americas,11729,16,4.99,6,1,Media
+Estacion_44,Caracas,4705,9,16.75,9,1,Media
+Estacion_36,Suba,13111,11,2.58,8,0,Baja
+Estacion_04,Caracas,4734,8,9.08,4,0,Baja
+Estacion_06,NQS,4433,19,17.67,4,0,Media
+Estacion_32,Calle 80,26555,5,14.4,9,1,Alta
+Estacion_37,Calle 80,24048,7,11.59,1,0,Media
+Estacion_11,Americas,7415,7,8.98,6,1,Media
+Estacion_11,Calle 80,25294,22,16.62,2,0,Alta
+Estacion_08,NQS,2998,23,14.77,9,1,Media
+Estacion_34,NQS,9247,13,10.43,1,0,Baja
+Estacion_01,NQS,21477,5,18.06,1,1,Alta
+Estacion_35,NQS,9810,19,6.14,4,0,Baja
+Estacion_29,Calle 80,22185,13,5.07,3,0,Baja
+Estacion_28,Calle 80,26356,21,13.57,5,1,Alta
+Estacion_41,Caracas,2915,10,19.5,3,0,Media
+Estacion_32,Caracas,1695,24,6.45,4,0,Baja
+Estacion_44,NQS,28260,20,6.49,6,0,Media
+Estacion_46,Americas,16093,7,4.51,6,1,Media
+Estacion_56,Norte,15688,18,17.49,10,0,Media
+Estacion_48,NQS,14447,8,6.08,5,0,Media
+Estacion_32,Norte,13575,10,11.06,6,1,Alta
+Estacion_30,Caracas,21014,7,19.84,7,1,Alta
+Estacion_15,Caracas,17813,17,2.22,2,0,Baja
+Estacion_36,Norte,5738,8,12.02,7,0,Media
+Estacion_09,Suba,19173,16,11.22,9,0,Media
+Estacion_56,Americas,20382,15,16.53,4,0,Media
+Estacion_51,Norte,4294,19,8.4,2,1,Baja
+Estacion_08,Americas,11925,24,9.39,4,0,Baja
+Estacion_48,Norte,23925,2,5.02,3,1,Alta
+Estacion_08,Americas,18943,24,15.33,6,1,Media
+Estacion_44,NQS,4954,4,16.12,9,0,Media
+Estacion_06,Norte,2162,14,4.46,6,0,Baja
+Estacion_30,Caracas,17855,9,9.08,2,0,Baja
+Estacion_40,Suba,14390,16,18.07,4,1,Alta
+Estacion_44,Americas,28871,18,2.05,7,1,Media
+Estacion_26,NQS,16145,21,7.38,4,0,Baja
+Estacion_56,Americas,28014,11,11.99,6,0,Alta
+Estacion_47,NQS,7215,23,8.01,7,1,Media
+Estacion_13,NQS,13973,9,6.9,4,0,Media
+Estacion_41,Americas,5049,6,10.28,7,0,Baja
+Estacion_44,Norte,17653,10,5.27,4,0,Baja
+Estacion_21,Suba,6465,14,11.53,2,1,Media
+Estacion_45,Suba,15276,17,14.72,4,1,Alta
+Estacion_54,Calle 80,10980,21,12.36,5,0,Baja
+Estacion_50,Caracas,6386,7,3.68,1,0,Baja
+Estacion_46,Americas,3807,8,17.2,9,0,Media
+Estacion_39,Caracas,15850,23,5.15,6,1,Media
+Estacion_17,Suba,28473,12,15.77,1,0,Alta
+Estacion_48,Calle 80,6763,7,8.49,9,0,Baja
+Estacion_22,NQS,12745,24,16.09,9,0,Media
+Estacion_32,NQS,7513,12,5.71,1,1,Media
+Estacion_19,Caracas,24460,24,5.36,2,0,Baja
+Estacion_19,Americas,13032,23,10.95,4,1,Media
+Estacion_10,Americas,29259,22,2.59,6,1,Alta
+Estacion_58,NQS,8110,15,6.06,8,1,Media
+Estacion_09,NQS,3341,20,15.03,5,0,Baja
+Estacion_06,Norte,17893,24,17.07,7,0,Media
+Estacion_57,Caracas,19899,8,3.45,1,0,Baja
+Estacion_34,Norte,29732,2,17.88,7,0,Alta
+Estacion_27,Calle 80,26271,9,16.36,10,1,Alta
+Estacion_45,Caracas,26641,16,17.65,6,0,Alta
+Estacion_23,Norte,19393,14,14.57,5,0,Media
+Estacion_08,Norte,11434,3,14.13,3,1,Alta
+Estacion_44,Norte,13442,14,11.45,10,0,Media
+Estacion_11,Caracas,4878,6,13.75,1,0,Media
+Estacion_34,Caracas,13501,13,18.54,3,1,Alta
+Estacion_57,Suba,11569,15,3.81,2,1,Baja
+Estacion_57,Norte,2041,16,7.68,9,1,Media
+Estacion_22,Norte,6929,11,3.3,5,0,Baja
+Estacion_47,NQS,16503,11,19.01,10,1,Alta
+Estacion_37,Norte,11711,17,10.01,7,1,Media
+Estacion_29,Caracas,29813,19,14.16,6,0,Alta
+Estacion_09,Suba,14877,20,17.14,6,0,Media
+Estacion_23,Calle 80,28803,9,19.84,3,1,Alta
+Estacion_40,Caracas,20161,11,4.91,6,0,Baja
+Estacion_60,Caracas,2171,9,16.39,7,0,Baja
+Estacion_01,Caracas,6900,14,17.97,10,1,Alta
+Estacion_44,Caracas,21468,4,2.88,6,1,Alta
+Estacion_51,Americas,16808,11,15.57,10,0,Media
+Estacion_58,Suba,9751,6,8.39,10,1,Media
+Estacion_26,Calle 80,16140,14,13.67,6,1,Alta
+Estacion_08,Suba,27187,21,11.25,5,1,Alta
+Estacion_17,Calle 80,12272,24,6.68,2,0,Baja
+Estacion_52,Americas,2308,12,4.43,3,0,Baja
+Estacion_53,Suba,10018,3,4.11,9,1,Media
+Estacion_39,Caracas,28141,7,3.86,2,0,Media
+Estacion_08,Suba,23092,4,13.48,4,1,Alta
+Estacion_08,NQS,25287,19,8.33,7,1,Alta
+Estacion_29,Americas,27437,24,5.9,3,0,Media
+Estacion_36,Calle 80,4407,14,14.45,10,1,Media
+Estacion_02,Calle 80,9197,6,14.36,7,1,Alta
+Estacion_42,Suba,2734,2,11.71,1,1,Media
+Estacion_33,Caracas,1137,24,18.83,3,1,Media
+Estacion_01,Americas,25207,9,8.94,8,1,Alta
+Estacion_06,Norte,28172,4,17.05,9,1,Alta
+Estacion_28,NQS,5517,6,3.35,10,1,Media
+Estacion_44,Caracas,21943,7,15.32,9,1,Alta
+Estacion_50,Calle 80,16512,17,19.79,1,0,Media
+Estacion_26,Caracas,3007,22,17.24,8,0,Baja
+Estacion_18,Calle 80,27557,8,12.43,2,0,Media
+Estacion_59,NQS,26266,17,13.28,1,1,Alta
+Estacion_28,Calle 80,17456,3,8.36,7,0,Media
+Estacion_19,Caracas,21529,2,14.23,5,1,Alta
+Estacion_27,Norte,12520,3,15.87,7,0,Media
+Estacion_01,Suba,23993,23,19.97,9,0,Media
+Estacion_19,Caracas,13905,15,10.86,1,0,Baja
+Estacion_31,Caracas,29687,20,3.1,6,1,Alta
+Estacion_56,Calle 80,2830,2,12.73,9,1,Media
+Estacion_45,Suba,5992,2,4.14,5,1,Media
+Estacion_47,Suba,29094,21,6.41,6,1,Alta
+Estacion_33,Suba,9374,4,7.92,5,0,Baja
+Estacion_07,Caracas,10009,5,15.16,10,1,Alta
+Estacion_24,Suba,23947,13,5.31,1,0,Media
+Estacion_60,NQS,6491,15,4.98,9,0,Baja
+Estacion_03,Calle 80,15893,7,2.81,9,1,Media
+Estacion_53,Norte,9295,12,17.72,9,1,Alta
+Estacion_42,Americas,6740,17,14.48,5,0,Baja
+Estacion_18,Caracas,28967,12,2.72,6,1,Alta
+Estacion_47,NQS,6797,10,2.51,4,0,Baja
+Estacion_51,Suba,3734,3,12.06,3,1,Media
+Estacion_03,Calle 80,20544,12,7.09,9,1,Alta
+Estacion_07,Calle 80,26152,20,12.74,6,1,Alta
+Estacion_40,Suba,4697,16,9.82,8,1,Media
+Estacion_60,Calle 80,21528,22,18.62,2,1,Alta
+Estacion_02,Calle 80,16683,4,7.18,8,0,Media
+Estacion_40,Americas,25071,2,14.22,7,1,Alta
+Estacion_09,Calle 80,4681,14,2.97,10,0,Baja
+Estacion_40,NQS,29302,6,19.21,2,0,Alta
+Estacion_38,Americas,18954,15,19.65,6,1,Alta
+Estacion_06,NQS,25423,22,15.3,6,1,Alta
+Estacion_41,Suba,11497,9,10.37,6,0,Baja
+Estacion_54,NQS,28359,14,5.96,1,0,Media
+Estacion_52,Norte,19165,17,16.63,5,1,Alta
+Estacion_02,NQS,4681,5,15.25,3,0,Media
+Estacion_15,Caracas,27765,22,6.0,7,0,Media
+Estacion_15,NQS,24078,6,10.12,3,0,Media
+Estacion_28,Norte,9706,20,10.33,5,0,Baja
+Estacion_09,Suba,16825,17,16.88,7,1,Alta
+Estacion_52,Caracas,12254,5,14.31,1,1,Alta
+Estacion_47,Suba,16761,18,13.58,8,1,Alta
+Estacion_49,NQS,28996,6,13.7,8,0,Alta
+Estacion_12,Calle 80,27069,15,6.87,1,1,Alta
+Estacion_01,Calle 80,7250,24,8.69,1,1,Media
+Estacion_55,Norte,29183,23,2.82,9,0,Media
+Estacion_18,Caracas,13700,22,16.16,3,0,Baja
+Estacion_40,Suba,21441,13,9.79,9,0,Media
+Estacion_55,Americas,23163,14,9.89,5,1,Alta
+Estacion_03,NQS,15005,8,6.42,4,1,Media
+Estacion_01,Americas,14243,23,5.77,3,0,Baja
+Estacion_01,Norte,14236,12,12.58,7,0,Media
+Estacion_10,Caracas,26014,19,6.19,2,0,Media
+Estacion_04,Norte,12204,10,3.16,5,1,Media
+Estacion_50,Norte,9118,19,15.82,4,0,Baja
+Estacion_37,Suba,11486,7,8.78,2,0,Media
+Estacion_59,Suba,6651,18,8.84,4,0,Baja
+Estacion_49,Calle 80,12354,3,9.76,6,1,Media
+Estacion_58,Caracas,4308,4,16.67,7,0,Media
+Estacion_15,Suba,3602,10,7.78,1,1,Media
+Estacion_18,Suba,21992,13,15.64,9,1,Alta
+Estacion_51,NQS,3245,18,18.91,9,1,Alta
+Estacion_15,Caracas,17478,10,13.9,7,0,Media
+Estacion_04,Norte,23617,2,9.77,10,0,Alta
+Estacion_41,Norte,22010,9,15.46,5,0,Media
+Estacion_49,Americas,13936,12,10.24,9,1,Alta
+Estacion_59,Americas,6615,14,9.46,8,1,Media
+Estacion_56,Calle 80,27990,16,11.46,6,1,Alta
+Estacion_08,NQS,25220,7,7.72,2,1,Alta
+Estacion_47,Caracas,18755,16,3.88,6,1,Media
+Estacion_51,NQS,3516,16,9.47,10,0,Baja
+Estacion_42,Caracas,2020,19,4.23,10,1,Media
+Estacion_50,Suba,10141,14,9.39,5,1,Media
+Estacion_51,Americas,5568,20,12.02,3,0,Baja
+Estacion_27,Suba,25951,7,18.75,8,1,Alta
+Estacion_03,Americas,6968,18,2.65,1,0,Baja
+Estacion_28,Suba,9197,3,13.19,2,0,Media
+Estacion_13,Calle 80,29297,4,10.24,6,0,Alta
+Estacion_07,Norte,24730,21,2.36,10,0,Media
+Estacion_08,NQS,7342,12,6.49,4,0,Baja
+Estacion_42,Caracas,12123,16,4.13,5,0,Baja
+Estacion_31,Suba,15957,15,5.9,4,1,Media
+Estacion_33,Calle 80,20264,17,6.94,5,0,Media
+Estacion_45,NQS,28150,7,9.22,1,0,Media
+Estacion_33,Americas,26263,6,11.52,6,1,Alta
+Estacion_38,Suba,29339,2,2.02,6,0,Media
+Estacion_06,Caracas,2178,21,4.91,4,0,Baja
+Estacion_52,Calle 80,7854,7,3.68,3,0,Baja
+Estacion_27,Calle 80,17327,15,11.89,8,1,Media
+Estacion_10,NQS,2424,12,7.92,2,0,Baja
+Estacion_49,Norte,11305,5,11.87,1,1,Media
+Estacion_45,Calle 80,5454,11,5.99,1,0,Baja
+Estacion_04,Norte,28055,3,2.44,9,0,Media
+Estacion_12,Caracas,2836,6,18.94,4,1,Media
+Estacion_01,Suba,5303,5,3.95,2,1,Media
+Estacion_17,Caracas,6658,20,4.28,9,0,Baja
+Estacion_06,Calle 80,5309,15,4.64,2,0,Baja
+Estacion_43,Calle 80,17489,23,19.66,4,1,Alta
+Estacion_32,NQS,11566,12,13.12,1,0,Baja
+Estacion_59,Americas,27461,6,12.99,7,0,Alta
+Estacion_45,Suba,8563,15,19.76,7,1,Alta
+Estacion_37,NQS,16579,23,3.59,8,0,Baja
+Estacion_31,Norte,20143,14,19.54,3,1,Alta
+Estacion_04,NQS,19154,2,5.67,4,1,Media
+Estacion_05,Americas,24095,8,13.22,10,1,Alta
+Estacion_37,Caracas,6854,23,9.56,9,0,Baja
+Estacion_01,Norte,15716,13,8.91,1,0,Baja
+Estacion_03,Norte,24217,23,18.76,7,0,Media
+Estacion_14,Americas,26028,13,4.69,9,0,Media
+Estacion_54,Calle 80,18916,2,19.95,6,1,Alta
+Estacion_28,Calle 80,19905,22,8.82,7,1,Media
+Estacion_43,Calle 80,26060,19,13.68,1,1,Alta
+Estacion_25,Calle 80,19121,18,19.42,1,1,Alta
+Estacion_11,Suba,28517,24,3.04,1,1,Media
+Estacion_23,Suba,4700,6,18.61,2,0,Media
+Estacion_06,NQS,11089,22,12.22,10,0,Baja
+Estacion_47,Suba,4253,7,14.68,7,0,Media
+Estacion_12,NQS,3626,24,4.69,8,1,Baja
+Estacion_23,Suba,14686,6,11.6,3,0,Media
+Estacion_59,Americas,7552,14,14.12,10,1,Media
+Estacion_36,Calle 80,12807,20,10.21,2,0,Baja
+Estacion_28,Norte,13697,3,4.79,10,1,Media
+Estacion_33,Calle 80,19007,3,6.39,1,1,Alta
+Estacion_48,Caracas,28426,21,17.38,1,0,Media
+Estacion_16,Caracas,25633,3,2.62,1,0,Media
+Estacion_39,Norte,11971,16,14.76,8,0,Media
+Estacion_53,Caracas,10442,23,19.99,3,0,Media
+Estacion_35,Norte,23353,16,2.13,5,0,Baja
+Estacion_27,Americas,4586,13,4.9,5,1,Baja
+Estacion_09,Caracas,16674,11,14.13,8,0,Media
+Estacion_15,Caracas,13267,16,3.08,4,0,Baja
+Estacion_57,Suba,6301,15,12.62,1,1,Media
+Estacion_33,Caracas,18877,13,14.31,4,1,Media
+Estacion_19,Suba,10301,5,12.59,3,0,Baja
+Estacion_26,Calle 80,6382,17,8.57,8,1,Baja
+Estacion_35,NQS,19943,19,14.55,8,0,Media
+Estacion_33,Suba,6051,18,12.7,1,0,Baja
+Estacion_42,Caracas,20513,3,5.74,8,0,Media
+Estacion_16,NQS,5700,18,12.14,1,0,Baja
+Estacion_39,NQS,13608,18,17.87,7,0,Media
+Estacion_27,Suba,24432,6,14.0,4,1,Alta
+Estacion_57,Suba,7630,21,10.49,4,0,Baja
+Estacion_10,Caracas,23261,14,7.79,5,0,Media
+Estacion_09,Norte,21936,12,3.55,4,0,Media
+Estacion_28,NQS,27177,18,6.4,8,0,Media
+Estacion_31,Calle 80,5897,13,2.2,10,0,Baja
+Estacion_42,Suba,21739,14,19.76,9,1,Alta
+Estacion_25,Calle 80,28164,9,6.0,5,1,Alta
+Estacion_55,NQS,23128,23,16.67,6,1,Alta
+Estacion_29,Suba,6449,24,5.04,5,0,Baja
+Estacion_08,Caracas,24843,4,7.1,8,1,Alta
+Estacion_08,Suba,4112,18,9.53,6,1,Baja
+Estacion_59,Suba,18077,2,7.84,5,1,Alta
+Estacion_09,NQS,15432,10,16.37,5,0,Media
+Estacion_57,Suba,16401,24,19.24,4,1,Media
+Estacion_17,Calle 80,16067,6,17.76,6,0,Media
+Estacion_06,NQS,1912,10,4.76,7,1,Baja
+Estacion_19,Norte,15738,7,15.98,5,0,Media
+Estacion_37,Suba,28166,18,4.66,9,1,Media
+Estacion_26,Caracas,13663,12,18.44,9,0,Media
+Estacion_48,NQS,9030,15,11.32,5,1,Media
+Estacion_37,Caracas,29850,23,8.05,10,0,Media
+Estacion_25,Norte,3870,13,4.83,2,1,Baja
+Estacion_39,Norte,15102,18,2.21,10,0,Baja
+Estacion_59,Norte,15865,4,6.46,3,1,Media
+Estacion_25,Calle 80,14860,6,18.45,6,1,Alta
+Estacion_10,NQS,27730,23,16.35,3,0,Alta
+Estacion_25,NQS,13231,21,19.46,5,0,Media
+Estacion_51,Suba,29226,17,3.81,4,1,Media
+Estacion_14,Americas,2938,10,12.66,8,0,Baja
+Estacion_57,Americas,22284,6,6.63,1,0,Media
+Estacion_36,Americas,18196,21,11.77,9,1,Media
+Estacion_37,Caracas,7976,20,7.77,10,0,Baja
+Estacion_20,Caracas,7611,7,7.1,6,0,Baja
+Estacion_56,NQS,21871,15,12.33,6,0,Media
+Estacion_03,Suba,19491,16,5.3,7,0,Media
+Estacion_18,Americas,18724,12,10.44,2,0,Media
+Estacion_26,NQS,2474,23,13.71,8,0,Baja
+Estacion_29,Americas,18339,4,4.31,3,0,Baja
+Estacion_29,Caracas,29461,7,18.75,7,0,Alta
+Estacion_09,Norte,1502,4,11.1,4,0,Baja
+Estacion_14,Suba,14601,17,16.75,8,0,Media
+Estacion_06,NQS,15337,16,13.77,8,0,Media
+Estacion_35,Caracas,27006,24,14.78,3,1,Alta
+Estacion_22,Suba,9202,14,14.89,7,0,Media
+Estacion_34,Americas,14791,5,17.75,5,1,Alta
+Estacion_36,Norte,21799,12,13.04,3,1,Alta
+Estacion_43,Norte,2749,4,7.01,6,1,Media
+Estacion_33,Suba,24232,17,3.79,10,1,Alta
+Estacion_39,Americas,24845,17,12.91,1,0,Media
+Estacion_36,Norte,21870,21,3.19,10,1,Media
+Estacion_40,Americas,19797,9,6.34,9,0,Media
+Estacion_37,Americas,22681,9,3.09,6,1,Media
+Estacion_19,Calle 80,23671,3,11.88,7,0,Media
+Estacion_15,Calle 80,27199,11,4.89,4,0,Media
+Estacion_48,NQS,13417,12,12.99,2,0,Media
+Estacion_21,Norte,14226,19,16.24,6,0,Media
+Estacion_33,Caracas,19500,19,16.79,9,0,Media
+Estacion_12,Calle 80,6599,5,7.57,3,1,Baja
+Estacion_26,Norte,25831,8,11.88,8,0,Alta
+Estacion_32,Americas,23345,13,12.13,8,1,Alta
+Estacion_38,Suba,19301,9,10.51,8,0,Media
+Estacion_32,Norte,9748,2,13.79,4,1,Alta
+Estacion_22,NQS,11082,21,5.78,4,0,Baja
+Estacion_58,Calle 80,13614,18,19.63,5,0,Media
+Estacion_31,Calle 80,20214,13,3.77,9,0,Baja

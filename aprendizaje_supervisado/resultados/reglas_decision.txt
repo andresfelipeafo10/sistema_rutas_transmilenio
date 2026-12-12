@@ -1,0 +1,94 @@
+|--- hora_pico <= 0.50
+|   |--- pasajeros_diarios <= 15418.50
+|   |   |--- tiempo_espera_min <= 12.78
+|   |   |   |--- pasajeros_diarios <= 10078.00
+|   |   |   |   |--- tiempo_espera_min <= 12.02
+|   |   |   |   |   |--- class: Baja
+|   |   |   |   |--- tiempo_espera_min >  12.02
+|   |   |   |   |   |--- class: Baja
+|   |   |   |--- pasajeros_diarios >  10078.00
+|   |   |   |   |--- rutas_disponibles <= 18.50
+|   |   |   |   |   |--- class: Baja
+|   |   |   |   |--- rutas_disponibles >  18.50
+|   |   |   |   |   |--- class: Baja
+|   |   |--- tiempo_espera_min >  12.78
+|   |   |   |--- pasajeros_diarios <= 8302.50
+|   |   |   |   |--- rutas_disponibles <= 8.50
+|   |   |   |   |   |--- class: Media
+|   |   |   |   |--- rutas_disponibles >  8.50
+|   |   |   |   |   |--- class: Baja
+|   |   |   |--- pasajeros_diarios >  8302.50
+|   |   |   |   |--- tiempo_espera_min <= 14.00
+|   |   |   |   |   |--- class: Media
+|   |   |   |   |--- tiempo_espera_min >  14.00
+|   |   |   |   |   |--- class: Media
+|   |--- pasajeros_diarios >  15418.50
+|   |   |--- pasajeros_diarios <= 25697.50
+|   |   |   |--- tiempo_espera_min <= 6.72
+|   |   |   |   |--- rutas_disponibles <= 9.50
+|   |   |   |   |   |--- class: Media
+|   |   |   |   |--- rutas_disponibles >  9.50
+|   |   |   |   |   |--- class: Baja
+|   |   |   |--- tiempo_espera_min >  6.72
+|   |   |   |   |--- pasajeros_diarios <= 22283.00
+|   |   |   |   |   |--- class: Media
+|   |   |   |   |--- pasajeros_diarios >  22283.00
+|   |   |   |   |   |--- class: Media
+|   |   |--- pasajeros_diarios >  25697.50
+|   |   |   |--- tiempo_espera_min <= 11.43
+|   |   |   |   |--- tiempo_espera_min <= 8.59
+|   |   |   |   |   |--- class: Media
+|   |   |   |   |--- tiempo_espera_min >  8.59
+|   |   |   |   |   |--- class: Media
+|   |   |   |--- tiempo_espera_min >  11.43
+|   |   |   |   |--- rutas_disponibles <= 12.50
+|   |   |   |   |   |--- class: Alta
+|   |   |   |   |--- rutas_disponibles >  12.50
+|   |   |   |   |   |--- class: Alta
+|--- hora_pico >  0.50
+|   |--- pasajeros_diarios <= 16436.50
+|   |   |--- tiempo_espera_min <= 12.64
+|   |   |   |--- pasajeros_diarios <= 4641.50
+|   |   |   |   |--- tiempo_espera_min <= 6.93
+|   |   |   |   |   |--- class: Baja
+|   |   |   |   |--- tiempo_espera_min >  6.93
+|   |   |   |   |   |--- class: Media
+|   |   |   |--- pasajeros_diarios >  4641.50
+|   |   |   |   |--- tiempo_espera_min <= 3.84
+|   |   |   |   |   |--- class: Media
+|   |   |   |   |--- tiempo_espera_min >  3.84
+|   |   |   |   |   |--- class: Media
+|   |   |--- tiempo_espera_min >  12.64
+|   |   |   |--- pasajeros_diarios <= 8323.50
+|   |   |   |   |--- pasajeros_diarios <= 4821.50
+|   |   |   |   |   |--- class: Media
+|   |   |   |   |--- pasajeros_diarios >  4821.50
+|   |   |   |   |   |--- class: Media
+|   |   |   |--- pasajeros_diarios >  8323.50
+|   |   |   |   |--- rutas_disponibles <= 17.50
+|   |   |   |   |   |--- class: Alta
+|   |   |   |   |--- rutas_disponibles >  17.50
+|   |   |   |   |   |--- class: Media
+|   |--- pasajeros_diarios >  16436.50
+|   |   |--- tiempo_espera_min <= 7.06
+|   |   |   |--- pasajeros_diarios <= 24195.00
+|   |   |   |   |--- pasajeros_diarios <= 20429.00
+|   |   |   |   |   |--- class: Media
+|   |   |   |   |--- pasajeros_diarios >  20429.00
+|   |   |   |   |   |--- class: Media
+|   |   |   |--- pasajeros_diarios >  24195.00
+|   |   |   |   |--- tiempo_espera_min <= 3.81
+|   |   |   |   |   |--- class: Alta
+|   |   |   |   |--- tiempo_espera_min >  3.81
+|   |   |   |   |   |--- class: Alta
+|   |   |--- tiempo_espera_min >  7.06
+|   |   |   |--- pasajeros_diarios <= 19916.50
+|   |   |   |   |--- tiempo_espera_min <= 12.62
+|   |   |   |   |   |--- class: Media
+|   |   |   |   |--- tiempo_espera_min >  12.62
+|   |   |   |   |   |--- class: Alta
+|   |   |   |--- pasajeros_diarios >  19916.50
+|   |   |   |   |--- conexiones <= 1.50
+|   |   |   |   |   |--- class: Alta
+|   |   |   |   |--- conexiones >  1.50
+|   |   |   |   |   |--- class: Alta
