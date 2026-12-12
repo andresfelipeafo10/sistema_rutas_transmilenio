@@ -1,0 +1,61 @@
+﻿estacion,troncal,pasajeros_diarios,rutas_disponibles,tiempo_espera_min,conexiones,grupo
+Estacion_01,Caracas,23445,17,13.3,4,2
+Estacion_02,Caracas,21224,6,14.71,1,2
+Estacion_03,Suba,23073,18,4.54,8,4
+Estacion_04,NQS,14061,13,14.12,4,2
+Estacion_05,Suba,19672,11,8.32,8,4
+Estacion_06,Calle 80,7590,4,3.77,5,5
+Estacion_07,NQS,25002,8,12.1,6,4
+Estacion_08,Suba,11281,3,13.72,9,0
+Estacion_09,Suba,23573,19,8.6,2,1
+Estacion_10,Calle 80,2270,14,11.2,2,3
+Estacion_11,NQS,22598,10,6.91,9,4
+Estacion_12,NQS,11743,3,5.27,5,5
+Estacion_13,Calle 80,4767,17,5.72,5,1
+Estacion_14,Américas,20425,23,12.99,4,2
+Estacion_15,Américas,21308,4,12.99,3,2
+Estacion_16,Calle 80,24338,21,6.46,4,1
+Estacion_17,Autonorte,20793,16,5.4,2,1
+Estacion_18,Suba,1213,20,10.98,8,0
+Estacion_19,Calle 80,21450,8,8.51,8,4
+Estacion_20,Américas,17494,2,4.37,2,5
+Estacion_21,Calle 80,20384,17,9.78,5,2
+Estacion_22,Caracas,23185,15,9.64,6,4
+Estacion_23,Caracas,17217,20,3.37,3,1
+Estacion_24,Calle 80,13665,24,7.9,2,1
+Estacion_25,NQS,25749,2,3.7,3,5
+Estacion_26,NQS,9160,23,10.94,3,1
+Estacion_27,Caracas,17154,13,10.97,8,0
+Estacion_28,Calle 80,12785,11,5.0,8,4
+Estacion_29,Calle 80,1658,4,11.67,1,3
+Estacion_30,Suba,14394,18,9.01,2,1
+Estacion_31,NQS,5417,13,8.35,7,0
+Estacion_32,Caracas,12049,7,10.56,3,3
+Estacion_33,Américas,11492,24,4.42,1,1
+Estacion_34,Calle 80,28895,10,11.4,9,4
+Estacion_35,Calle 80,8710,19,12.35,9,0
+Estacion_36,Autonorte,21790,20,6.27,5,1
+Estacion_37,Caracas,3795,12,8.47,9,0
+Estacion_38,Suba,6868,18,9.95,3,3
+Estacion_39,Américas,6126,12,12.1,8,0
+Estacion_40,Calle 80,21865,17,10.53,4,2
+Estacion_41,Caracas,17939,4,4.01,6,5
+Estacion_42,Suba,13058,20,8.93,1,1
+Estacion_43,Autonorte,10566,17,4.24,2,1
+Estacion_44,Autonorte,18042,20,14.1,2,2
+Estacion_45,NQS,17851,12,10.09,4,2
+Estacion_46,Autonorte,1661,5,8.79,9,0
+Estacion_47,Calle 80,23700,3,8.84,1,5
+Estacion_48,Suba,15230,12,9.86,9,0
+Estacion_49,Américas,14731,20,6.98,3,1
+Estacion_50,Américas,16100,21,3.26,4,1
+Estacion_51,Calle 80,24963,2,4.68,9,4
+Estacion_52,Autonorte,17067,9,11.07,1,2
+Estacion_53,Caracas,9156,7,11.72,6,0
+Estacion_54,NQS,23291,9,13.99,1,2
+Estacion_55,NQS,7676,7,9.66,1,3
+Estacion_56,Américas,11757,9,12.7,8,0
+Estacion_57,NQS,10197,6,6.49,9,0
+Estacion_58,Américas,15937,22,14.23,3,2
+Estacion_59,Autonorte,5773,14,8.22,1,3
+Estacion_60,NQS,29779,5,11.98,9,4
